@@ -188,7 +188,7 @@
             btn.innerText = '로그아웃';
             const user = users[currentUser];
             if(user.child) {
-                info.innerHTML = `👶 <strong>${user.child.name}</strong> 아이가 보호중입니다.`;
+                info.innerHTML = `👶 <strong>${user.child.name}</strong> 아이가 성장중입니다.`;
                 renderDday(user.child.birth);
             } else {
                 info.innerText = "아이 정보를 등록해 주세요.";
